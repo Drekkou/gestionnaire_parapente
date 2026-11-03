@@ -1,4 +1,8 @@
 #define _POSIX_C_SOURCE 200809L
+
+#ifndef _VOL_H_
+#define _VOL_H_
+
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>
@@ -6,8 +10,6 @@
 
 #include"coordonnee.h"
 
-#ifndef _VOL_H_
-#define _VOL_H_
 
 typedef struct Vol_
 {
@@ -20,13 +22,13 @@ typedef struct Vol_
 }Vol;
 
 //creer un vol vide
-Vol *creer_vol_vide();
+Vol* creer_vol_vide();
 
 //initialise un vol 
-Vol *init_vol(char date; );
+Vol* init_vol(char date; );
 
 //ajoute une coordonnee a la fin d'un vol
-Vol *add_coord(int lat, int lon, int alt_a, int alt_b);
+Vol* add_coord(int lat, int lon, int alt_a, int alt_b);
 
 
 #endif
