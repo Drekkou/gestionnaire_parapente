@@ -24,6 +24,7 @@ Liste_Coord creer_liste_coord_vide() {
         exit(-1);
     }
     memset(&sentinelle->coord, 0, sizeof(Coordonnee));
+
     sentinelle->prev = NULL;
     sentinelle->suiv = NULL;
 
