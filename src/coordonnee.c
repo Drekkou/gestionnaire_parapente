@@ -10,6 +10,8 @@ Cellule_Liste_Coord* creer_cellule_liste_coord(Coordonnee coord) {
     }
 
     cell->coord = coord;
+
+
     cell->prev = NULL;
     cell->suiv = NULL;
     return cell;
